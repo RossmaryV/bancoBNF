@@ -6,7 +6,7 @@ import { ClienteComponent } from './cliente.component'; // Importa el componente
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterOutlet, MenuComponent],
+  imports: [RouterOutlet, MenuComponent, ClienteComponent],
   templateUrl: './app.component.html',
   styleUrls: ['./app.component.scss']
 })

@@ -10,11 +10,20 @@ app.use(express.json());
 
 // Ruta de prueba
 app.get('/api/health', (req, res) => {
-  res.json({ 
-    status: 'OK', 
-    message: 'Backend funcionando!',
-    timestamp: new Date().toISOString()
-  });
+  // res.json({ 
+  //   status: 'OK', 
+  //   message: 'Backend funcionando!',
+  //   timestamp: new Date().toISOString()
+  // });
+  res.send("<h1>Puto</h1>")
+});
+app.get('/', (req, res) => {
+  // res.json({ 
+  //   status: 'OK', 
+  //   message: 'Backend funcionando!',
+  //   timestamp: new Date().toISOString()
+  // });
+  res.send("<h1>Ever Gay</h1>")
 });
 
 // Iniciar servidor
